@@ -13,7 +13,7 @@ const instrumentSerif = Instrument_Serif({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://horizonb2b-prototype-sntd.vercel.app"),
+  metadataBase: new URL("https://horizonb2b-prototype.vercel.app"),
   title: "Horizon B2B — Leads LinkedIn pour fondateurs B2B",
   description:
     "Agence LinkedIn à Montréal. On positionne les fondateurs B2B comme la référence de leur industrie pour attirer 3–5 leads qualifiés par mois.",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     title: "Horizon B2B — Leads LinkedIn pour fondateurs B2B",
     description:
       "Agence LinkedIn à Montréal. On positionne les fondateurs B2B comme la référence de leur industrie pour attirer 3–5 leads qualifiés par mois.",
-    url: "https://horizonb2b-prototype-sntd.vercel.app",
+    url: "https://horizonb2b-prototype.vercel.app",
     siteName: "Horizon B2B",
     images: [
       {
