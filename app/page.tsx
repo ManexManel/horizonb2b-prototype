@@ -10,7 +10,7 @@ import Footer from "./components/layout/Footer";
 
 export default function Home() {
   return (
-    <main className="bg-slate-900 min-h-screen">
+    <main style={{ background: "var(--bg)", minHeight: "100vh" }}>
       <Navbar />
       <Hero />
       <ProofBar />
