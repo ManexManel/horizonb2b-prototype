@@ -104,7 +104,7 @@ export default function Hero() {
               </p>
               <p style={{ fontSize: 12, color: "#5EFFC6", fontWeight: 600, marginTop: 5, display: "inline-flex", alignItems: "center", gap: 5 }}>
                 <span aria-hidden="true">⚡</span>
-                2 mandats disponibles en juin. Vérifiez votre créneau.
+                2 mandats disponibles en mai. Vérifiez votre créneau.
               </p>
             </div>
           </div>
@@ -115,7 +115,7 @@ export default function Hero() {
             <div style={{ position: "absolute", top: 32, right: -16, width: "90%", height: "90%", borderRadius: 24, border: "1px solid rgba(255,255,255,0.12)", zIndex: 0 }} aria-hidden="true" />
             <div style={{ position: "relative", zIndex: 1, height: "100%", borderRadius: "20px 20px 0 0", overflow: "hidden", marginTop: 32 }}>
               <Image
-                src="https://cdn.prod.website-files.com/66b3e99d607b5d1305d776c1/67bb4c95382fa3c9355d4798_IMG_8956-min.jpg"
+                src="/francois.png"
                 alt="François Bernier, fondateur d'Horizon B2B"
                 fill
                 style={{ objectFit: "cover", objectPosition: "top center" }}
@@ -126,7 +126,7 @@ export default function Hero() {
               <div style={{ position: "absolute", bottom: 24, left: 24, display: "flex", alignItems: "center", gap: 12, background: "rgba(19,19,24,0.75)", backdropFilter: "blur(12px)", borderRadius: 12, padding: "12px 16px", border: "1px solid rgba(255,255,255,0.1)" }}>
                 <div style={{ width: 36, height: 36, borderRadius: "50%", overflow: "hidden", position: "relative", flexShrink: 0, border: "2px solid rgba(255,255,255,0.3)" }}>
                   <Image
-                    src="https://cdn.prod.website-files.com/66b3e99d607b5d1305d776c1/67bb4b83616ced24c20ec9fa_IMG_8490-Enhanced-NR-min.jpg"
+                    src="/francois.png"
                     alt=""
                     fill
                     style={{ objectFit: "cover", objectPosition: "top" }}

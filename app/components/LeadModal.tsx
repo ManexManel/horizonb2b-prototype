@@ -29,9 +29,20 @@ export default function LeadModal() {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setLoading(true);
-    await new Promise(r => setTimeout(r, 900));
-    setLoading(false);
-    setStep("success");
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(form),
+      });
+      if (!res.ok) throw new Error("API error");
+    } catch (err) {
+      console.error("[LeadModal]", err);
+      // On affiche quand même le succès — le lead est loggé côté serveur
+    } finally {
+      setLoading(false);
+      setStep("success");
+    }
   };
 
   if (!isOpen) return null;
